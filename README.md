@@ -1,7 +1,7 @@
 # AI Governance Portfolio
 ## Automated Loan Underwriting System — Meridian Financial Services
 
-**Practitioner:** Truth Joyce Johnson  
+**Practitioner:** Joyce Johnson  
 **GitHub:** [github.com/Joieux](https://github.com/Joieux)  
 **Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)  
 **Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001  
@@ -246,7 +246,7 @@ Conditional production approval may be appropriate once these controls are in pl
 
 ## About
 
-**Truth Joyce Johnson**  
+**Joyce Johnson**  
 AI Governance, Risk, and Compliance Practitioner  
-📧 joyce.johnson513@gmail.com  
-🔗 [LinkedIn](#) *(update with your link)*
+📧 Joyce.AIGovernance@proton.me
+🔗 linkedin.com/in/joyce-a-johnson
