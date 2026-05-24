@@ -5,7 +5,7 @@
 **GitHub:** [github.com/Joieux](https://github.com/Joieux)  
 **Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)  
 **Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001  
-**Status:** Completed — May 2025
+**Status:** Completed — May 2026
 
 ---
 
