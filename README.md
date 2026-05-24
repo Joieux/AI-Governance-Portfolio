@@ -11,7 +11,7 @@
 
 ## VerifyWise Dashboard
 
-![VerifyWise Dashboard](./screenshots/verifywise-dashboard.png)
+![VerifyWise Dashboard](./screenshots/VerifyWise%20Dashboard.png)
 
 > *VerifyWise governance dashboard showing the Meridian Automated Loan Underwriting System assessment — use case registration, risk register, model inventory, vendor record, evidence pack, and policy library.*
 
