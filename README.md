@@ -9,6 +9,14 @@
 
 ---
 
+## VerifyWise Dashboard
+
+![VerifyWise Dashboard](./screenshots/verifywise-dashboard.png)
+
+> *VerifyWise governance dashboard showing the Meridian Automated Loan Underwriting System assessment — use case registration, risk register, model inventory, vendor record, evidence pack, and policy library.*
+
+---
+
 ## Overview
 
 This portfolio documents a complete AI governance assessment for a high-risk, 94% automated loan underwriting system at Meridian Financial Services, a fictional mid-sized financial services company. The work was completed using VerifyWise, an AI governance and compliance management platform.
