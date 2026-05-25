@@ -55,6 +55,11 @@ Approximately **94% of applications are processed automatically**. Only 6% reach
 ├── 07-evidence-documents/             ← Five governance evidence documents
 ├── 08-vendor-management/              ← CrediSure AI vendor record
 ├── 09-policy-manager/                 ← Three organizational AI policies
+├── 10-incident-management/            ← Pre-production incident record
+├── 11-iso-42001/                      ← ISO 42001 Clauses and Annexes assessment
+├── 12-nist-ai-rmf/                    ← NIST AI RMF controls assessment
+├── 13-eu-ai-act/                      ← EU AI Act requirements, CE Marking, and FRIA
+├── 14-portfolio-report/               ← Generated VerifyWise portfolio report (PDF)
 └── screenshots/                       ← VerifyWise platform screenshots
 ```
 
@@ -220,6 +225,88 @@ These policies establish the minimum governance, risk management, and third-part
 
 ---
 
+### Step 10 — Incident Management
+
+Documented a pre-production incident involving a potential disparate approval-rate pattern identified during validation testing.
+
+| Field | Value |
+|---|---|
+| **Incident Type** | Unexpected Behavior or Model Drift |
+| **Severity** | Serious |
+| **Status** | Open |
+| **Model Version** | CrediSure Credit Decision Engine v2.3 — Pre-production Pilot |
+| **Approval Status** | Pending |
+
+The incident is connected to Risk 1 (discriminatory lending outcomes) and Risk 2 (proxy bias). No production decisions were made. Automated decisioning was paused pending investigation, fairness testing, proxy-variable analysis, and adverse impact review.
+
+📁 [Incident record details →](./10-incident-management/README.md)
+
+---
+
+### Step 11 — ISO 42001 Clauses & Annexes
+
+Completed five ISO/IEC 42001 clauses and three annex controls covering scope definition, governance roles, risk assessment, risk treatment, and management review.
+
+| Control | Title | Status |
+|---|---|---|
+| Clause 4.3 | Determining the scope of the AI Management System | Implemented |
+| Clause 5.3 | Organizational roles, responsibilities, and authorities | Implemented |
+| Clause 6.1.2 | AI risk assessment | Implemented |
+| Clause 6.1.3 | AI risk treatment | Implemented |
+| Clause 9.3 | Management review | Implemented |
+| Annex A.5.2 | AI governance framework | Implemented |
+| Annex A.8 | AI system lifecycle management | Implemented |
+| Annex A.11 | Management of third-party AI related risks | Implemented |
+
+📁 [ISO 42001 details →](./11-iso-42001/README.md)
+
+---
+
+### Step 12 — NIST AI RMF Assessment
+
+Completed four NIST AI RMF sub-functions covering human-AI oversight roles, system context, evaluation evidence planning, and prioritized risk treatment.
+
+| Control | Function | Status |
+|---|---|---|
+| GOVERN 3.3.2 | Human-AI oversight roles and responsibilities | Implemented |
+| MAP 1.1.1 | AI system purpose and context documentation | Implemented |
+| MEASURE 2.2.1 | Test evidence and evaluation planning | Completed |
+| MANAGE 1.1.2 | Prioritized AI risk treatment | Completed |
+
+📁 [NIST AI RMF details →](./12-nist-ai-rmf/README.md)
+
+---
+
+### Step 13 — EU AI Act Assessment
+
+Completed EU AI Act requirements, assessments, CE Marking conformity steps, and a Fundamental Rights Impact Assessment (FRIA).
+
+**Requirements completed:** AI literacy and training (1.1), system risk controls documentation (6.4), AI system logging (6.9), explanation to affected persons (18.3)
+
+**Assessments completed:** Project scope, risk management system, human oversight
+
+**CE Marking:** High-risk classification confirmed (Annex III 5). Technical documentation compiled. Internal review and sign-off pending. Three policies linked.
+
+**FRIA Deployment Decision:** Proceed with conditions — fairness testing, proxy-bias review, reason code validation, human oversight procedures, appeal handling, vendor obligations, security/privacy review, and monitoring thresholds must be completed before full production approval.
+
+📁 [EU AI Act details →](./13-eu-ai-act/README.md)
+
+---
+
+### Final Step — Portfolio Report
+
+Generated the VerifyWise use case report for the Meridian Automated Loan Underwriting System and exported as a PDF.
+
+| Field | Value |
+|---|---|
+| **Report** | Joyce_Johnson_AI_Governance_Portfolio_Report.pdf |
+| **Format** | PDF |
+| **Use Case** | Meridian Automated Loan Underwriting System |
+
+📁 [Portfolio report →](./14-portfolio-report/)
+
+---
+
 ## Governance Assessment Summary
 
 Based on the full assessment, **Meridian is not ready for unrestricted production deployment** as of the assessment date. The following conditions must be met before launch:
@@ -248,7 +335,7 @@ Conditional production approval may be appropriate once these controls are in pl
 
 ## Skills Demonstrated
 
-`AI Risk Assessment` · `Model Risk Management` · `Fair Lending Compliance` · `Third-Party AI Vendor Risk` · `Governance Framework Design` · `EU AI Act` · `NIST AI RMF` · `ISO/IEC 42001` · `VerifyWise` · `Responsible AI` · `AI Policy` · `Bias and Fairness Controls` · `Explainability Assessment` · `Deployment Readiness Review`
+`AI Risk Assessment` · `Model Risk Management` · `Fair Lending Compliance` · `Third-Party AI Vendor Risk` · `Governance Framework Design` · `EU AI Act` · `NIST AI RMF` · `ISO/IEC 42001` · `VerifyWise` · `Responsible AI` · `AI Policy` · `Bias and Fairness Controls` · `Explainability Assessment` · `Deployment Readiness Review` · `Incident Management` · `Fundamental Rights Impact Assessment (FRIA)` · `CE Marking` · `AI Lifecycle Governance`
 
 ---
 
