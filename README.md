@@ -11,9 +11,11 @@
 
 ## VerifyWise Dashboard
 
-![VerifyWise Dashboard](./screenshots/VerifyWise%20Dashboard.png)
+![VerifyWise Dashboard — Overview](./screenshots/VerifyWise%20Dashboard-1.png)
 
-> *VerifyWise governance dashboard showing the Meridian Automated Loan Underwriting System assessment — use case registration, risk register, model inventory, vendor record, evidence pack, and policy library.*
+![VerifyWise Dashboard — Frameworks](./screenshots/VerifyWise%20Dashboard-2.png)
+
+> *VerifyWise governance dashboard showing the Meridian Automated Loan Underwriting System assessment — AI governance score, incident status, use case and framework risks, vendor risks, ISO 42001 clause progress, NIST AI RMF controls, policy status, and model lifecycle.*
 
 ---
 

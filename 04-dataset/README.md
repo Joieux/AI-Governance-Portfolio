@@ -1,6 +1,6 @@
 # Step 4 — Dataset Record
 
-**Platform:** VerifyWise → Inventory → Datasets → Add New Dataset
+**Platform:** VerifyWise → Inventory → Datasets 
 
 ## Dataset Record
 

@@ -1,6 +1,6 @@
 # Step 5 — Risk Register
 
-**Platform:** VerifyWise → Risk Management → Add New Risk
+**Platform:** VerifyWise → Risk Management 
 
 Six risks were identified and assessed for the Meridian Automated Loan Underwriting System. Risks were sourced from the IBM AI Risk Database, MIT AI Risk Repository, and created as custom risks.
 

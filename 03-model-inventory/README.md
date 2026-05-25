@@ -1,6 +1,6 @@
 # Step 3 — Model Inventory
 
-**Platform:** VerifyWise → Inventory → Model Inventory → Add New Model
+**Platform:** VerifyWise → Inventory → Model Inventory 
 
 ## Model Record
 

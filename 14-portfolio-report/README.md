@@ -1,6 +1,6 @@
 # Final Step — Portfolio Report
 
-**Platform:** VerifyWise → Reporting → Generate Report → Use Case Report
+**Platform:** VerifyWise → Reporting
 
 ## Report Details
 

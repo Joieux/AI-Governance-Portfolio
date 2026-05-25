@@ -1,6 +1,6 @@
 # Step 9 — Organizational Policies
 
-**Platform:** VerifyWise → Policy Manager → Policy Templates
+**Platform:** VerifyWise → Policy Manager 
 
 Three core AI governance policies were created from VerifyWise policy templates and saved to the organizational policy library.
 

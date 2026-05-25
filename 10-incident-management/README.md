@@ -1,6 +1,6 @@
 # Step 10 — Incident Management
 
-**Platform:** VerifyWise → Incident Management → Add New Incident
+**Platform:** VerifyWise → Incident Management 
 
 ## Incident Record
 

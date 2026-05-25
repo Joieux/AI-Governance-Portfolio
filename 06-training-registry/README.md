@@ -1,6 +1,6 @@
 # Step 6 — AI Training Registry
 
-**Platform:** VerifyWise → AI Training Registry → New Training
+**Platform:** VerifyWise → AI Training Registry 
 
 ## Training Record
 

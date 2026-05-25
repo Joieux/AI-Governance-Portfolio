@@ -17,7 +17,7 @@ Five governance evidence documents were uploaded to document the substantive gov
 
 ## Files
 
-The evidence documents are stored in this folder. Each document has been reviewed and updated with the practitioner's name as document owner prior to upload.
+The evidence documents are stored in this folder. 
 
 ## Screenshot
 

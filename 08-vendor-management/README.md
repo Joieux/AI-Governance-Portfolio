@@ -1,6 +1,6 @@
 # Step 8 — Vendor Management
 
-**Platform:** VerifyWise → Vendor Management → Add New Vendor
+**Platform:** VerifyWise → Vendor Management 
 
 ## Vendor Record
 
@@ -8,7 +8,7 @@
 |---|---|
 | **Vendor Name** | CrediSure AI |
 | **Website** | https://cyberprostraining.com |
-| **Vendor Contact** | Oyi Edu — Enterprise AI Risk Liaison |
+| **Vendor Contact** |Enterprise AI Risk Liaison |
 | **Review Status** | In Review |
 | **Review Date** | May 23, 2025 |
 

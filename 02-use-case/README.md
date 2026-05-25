@@ -1,6 +1,6 @@
 # Step 2 — Use Case Registration
 
-**Platform:** VerifyWise → Inventory → Use Cases → Create New Use Case
+**Platform:** VerifyWise → Inventory → Use Cases 
 
 ## Use Case Record
 

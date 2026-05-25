@@ -1,6 +1,6 @@
 # Step 1 — Organizational Governance Framework
 
-**Platform:** VerifyWise → Frameworks → Create New Framework
+**Platform:** VerifyWise → Frameworks
 
 ## Framework Record
 
