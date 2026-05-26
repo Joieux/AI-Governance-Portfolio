@@ -79,7 +79,7 @@ Approximately **94% of applications are processed automatically**. Only 6% reach
 
 ## Governance Work Completed
 
-### Step 1 — Organizational Framework
+### Organizational Framework
 
 Created an organizational-level AI governance framework in VerifyWise to track the governance assessment.
 
@@ -95,7 +95,7 @@ Created an organizational-level AI governance framework in VerifyWise to track t
 
 ---
 
-### Step 2 — Use Case Registration (EU AI Act)
+### Use Case Registration (EU AI Act)
 
 Registered the Meridian Automated Loan Underwriting System as a high-risk AI use case under the EU AI Act.
 
@@ -114,7 +114,7 @@ The system qualifies as high-risk because it affects access to credit and may cr
 
 ---
 
-### Step 3 — Model Inventory
+###  Model Inventory
 
 Documented the third-party AI model powering the underwriting system.
 
@@ -133,7 +133,7 @@ Key limitation noted: Meridian does not have full visibility into training data,
 
 ---
 
-### Step 4 — Dataset Record
+### Dataset Record
 
 Registered the dataset used to train and operate the underwriting model.
 
@@ -171,7 +171,7 @@ Risk 6 — lack of meaningful human oversight — carries the highest inherent r
 
 ---
 
-### Step 6 — AI Training Registry
+### AI Training Registry
 
 Documented planned governance training for the 12 stakeholders responsible for operating and overseeing the system.
 
@@ -190,7 +190,7 @@ Stakeholders include: AI Governance Lead, Compliance Reviewer, Model Risk Review
 
 ---
 
-### Step 7 — Evidence Documents
+### Evidence Documents
 
 Uploaded five governance evidence documents to the Meridian Loan Underwriting Evidence Pack in VerifyWise.
 
@@ -206,7 +206,7 @@ Uploaded five governance evidence documents to the Meridian Loan Underwriting Ev
 
 ---
 
-### Step 8 — Vendor Management
+### Vendor Management
 
 Created a vendor record for CrediSure AI, the third-party model provider.
 
@@ -221,7 +221,7 @@ Created a vendor record for CrediSure AI, the third-party model provider.
 
 ---
 
-### Step 9 — Organizational Policies
+### Organizational Policies
 
 Created three core AI governance policies from VerifyWise policy templates.
 
@@ -237,7 +237,7 @@ These policies establish the minimum governance, risk management, and third-part
 
 ---
 
-### Step 10 — Incident Management
+### Incident Management
 
 Documented a pre-production incident involving a potential disparate approval-rate pattern identified during validation testing.
 
@@ -255,7 +255,7 @@ The incident is connected to Risk 1 (discriminatory lending outcomes) and Risk 2
 
 ---
 
-### Step 11 — ISO 42001 Clauses & Annexes
+### ISO 42001 Clauses & Annexes
 
 Completed five ISO/IEC 42001 clauses and three annex controls covering scope definition, governance roles, risk assessment, risk treatment, and management review.
 
@@ -274,7 +274,7 @@ Completed five ISO/IEC 42001 clauses and three annex controls covering scope def
 
 ---
 
-### Step 12 — NIST AI RMF Assessment
+### NIST AI RMF Assessment
 
 Completed four NIST AI RMF sub-functions covering human-AI oversight roles, system context, evaluation evidence planning, and prioritized risk treatment.
 
@@ -289,7 +289,7 @@ Completed four NIST AI RMF sub-functions covering human-AI oversight roles, syst
 
 ---
 
-### Step 13 — EU AI Act Assessment
+### EU AI Act Assessment
 
 Completed EU AI Act requirements, assessments, CE Marking conformity steps, and a Fundamental Rights Impact Assessment (FRIA).
 
