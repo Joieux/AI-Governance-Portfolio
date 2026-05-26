@@ -1,4 +1,4 @@
-# Step 3 — Model Inventory
+# Model Inventory
 
 **Platform:** VerifyWise → Inventory → Model Inventory 
 

@@ -1,4 +1,4 @@
-# Step 1 — Organizational Governance Framework
+# Organizational Governance Framework
 
 **Platform:** VerifyWise → Frameworks
 

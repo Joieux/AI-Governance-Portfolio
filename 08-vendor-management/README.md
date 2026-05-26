@@ -1,4 +1,4 @@
-# Step 8 — Vendor Management
+# Vendor Management
 
 **Platform:** VerifyWise → Vendor Management 
 

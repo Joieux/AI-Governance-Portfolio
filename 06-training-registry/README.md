@@ -1,4 +1,4 @@
-# Step 6 — AI Training Registry
+# AI Training Registry
 
 **Platform:** VerifyWise → AI Training Registry 
 

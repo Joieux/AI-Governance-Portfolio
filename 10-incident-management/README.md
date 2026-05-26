@@ -1,4 +1,4 @@
-# Step 10 — Incident Management
+# Incident Management
 
 **Platform:** VerifyWise → Incident Management 
 

@@ -1,4 +1,4 @@
-# Step 7 — Evidence Documents
+# Evidence Documents
 
 **Platform:** VerifyWise → Evidence → Evidence & Documents  
 **Folder:** Meridian Loan Underwriting Evidence Pack

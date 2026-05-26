@@ -1,4 +1,4 @@
-# Step 4 — Dataset Record
+# Dataset Record
 
 **Platform:** VerifyWise → Inventory → Datasets 
 

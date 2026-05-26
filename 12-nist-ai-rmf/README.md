@@ -1,4 +1,4 @@
-# Step 12 — NIST AI RMF Assessment
+# NIST AI RMF Assessment
 
 **Platform:** VerifyWise → NIST AI RMF → Requirements and Controls
 

@@ -1,4 +1,4 @@
-# Step 2 — Use Case Registration
+# Use Case Registration
 
 **Platform:** VerifyWise → Inventory → Use Cases 
 

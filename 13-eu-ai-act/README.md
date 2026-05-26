@@ -1,4 +1,4 @@
-# Step 13 — EU AI Act Assessment
+# EU AI Act Assessment
 
 **Platform:** VerifyWise → Use Case → EU AI Act Requirements, Assessments, CE Marking & FRIA
 

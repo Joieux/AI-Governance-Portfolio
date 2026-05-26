@@ -1,4 +1,4 @@
-# Step 5 — Risk Register
+# Risk Register
 
 **Platform:** VerifyWise → Risk Management 
 

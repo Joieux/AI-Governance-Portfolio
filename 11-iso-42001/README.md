@@ -1,4 +1,4 @@
-# Step 11 — ISO 42001 Clauses & Annexes Assessment
+# ISO 42001 Clauses & Annexes Assessment
 
 **Platform:** VerifyWise → Framework → ISO 42001 → Clauses & Annexes
 

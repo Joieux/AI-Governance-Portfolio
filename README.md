@@ -4,8 +4,16 @@
 **Practitioner:** Joyce Johnson  
 **GitHub:** [github.com/Joieux](https://github.com/Joieux)  
 **Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)  
+**Training Platform** [cyberpros Training](https://cyberprostraining.com)
 **Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001  
 **Status:** Completed — May 2026
+
+---
+## Executive Summary
+
+I served as the **AI Governance Lead** for a fictional high-risk AI governance assessment involving Meridian Financial Services, a mid-sized financial services company piloting an automated loan underwriting system.
+
+The system uses a third-party AI model, **CrediSure Credit Decision Engine v2.3**, to evaluate small business loan applications and produce one of three outcomes:
 
 ---
 
