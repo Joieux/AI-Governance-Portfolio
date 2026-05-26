@@ -11,7 +11,7 @@ This folder contains VerifyWise platform screenshots documenting the completed g
 | `02-use-case.png` | Step 2 — Use Case | Meridian Automated Loan Underwriting System registered as high-risk AI use case |
 | `03-model-inventory.png` | Step 3 — Model Inventory | CrediSure Credit Decision Engine v2.3 in the model inventory |
 | `04-dataset.png` | Step 4 — Dataset | Small Business Loan Underwriting Dataset record |
-| `05-risk-register.png` | Step 5 — Risk Register | All six risks visible in the risk management dashboard |
+| `05-risk-register.png` | Risk Register | All six risks visible in the risk management dashboard |
 | `06-training-registry.png` | Step 6 — Training Registry | High-Risk AI Loan Underwriting Governance Training record |
 | `07-evidence-documents.png` | Step 7 — Evidence | Meridian Loan Underwriting Evidence Pack with all five documents |
 | `08-vendor-management.png` | Step 8 — Vendor | CrediSure AI vendor record |
@@ -20,4 +20,3 @@ This folder contains VerifyWise platform screenshots documenting the completed g
 | `11-iso-42001.png` | Step 11 — ISO 42001 | ISO 42001 Annex controls completed (A.5.2, A.8, A.11) |
 | `12-nist-ai-rmf.png` | Step 12 — NIST AI RMF | Four NIST AI RMF controls completed (GOVERN, MAP, MEASURE, MANAGE) |
 | `13-eu-ai-act-fria.png` | Step 13 — EU AI Act FRIA | EU AI Act FRIA summary with conditional approval recommendation |
-

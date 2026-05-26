@@ -1,13 +1,11 @@
 # AI Governance Portfolio
 ## Automated Loan Underwriting System — Meridian Financial Services
 
-**Practitioner:** Joyce Johnson  
-**GitHub:** [github.com/Joieux](https://github.com/Joieux)  
-**Platform:** [VerifyWise](https://cyberpros.verifywise.ai/) 
- 
+**Practitioner:** Joyce Johnson
+**GitHub:** [github.com/Joieux](https://github.com/Joieux)
+**Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)
 **Training Platform:** [Cyberpros Training](https://cyberprostraining.com)
-
-**Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001  
+**Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001
 **Status:** Completed — May 2026
 
 ---
@@ -152,7 +150,7 @@ Known biases documented: potential proxy bias through geography, industry classi
 
 ---
 
-### Step 5 — Risk Register
+### Risk Register
 
 Identified and assessed six governance risks for the system. Risks were sourced from the IBM AI Risk Database, MIT AI Risk Repository, and created as custom risks.
 
@@ -356,4 +354,5 @@ Conditional production approval may be appropriate once these controls are in pl
 **Joyce Johnson**  
 AI Governance, Risk, and Compliance Practitioner  
 📧 Joyce.AIGovernance@proton.me
+
 🔗 linkedin.com/in/joyce-a-johnson
