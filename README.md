@@ -3,8 +3,8 @@
 
 **Practitioner:** Joyce Johnson<br>
 **GitHub:** github.com/joieux<br>
-**Platform:** VerifyWise<br>
-**Training Platform:** Cyberpros Training<br>
+**Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)<br>
+**Training Platform:** [Cyberpros Training](https://cyberprostraining.com)<br>
 **Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001<br>
 **Status:** Completed — May 2026
 
