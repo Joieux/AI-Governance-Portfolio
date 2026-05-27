@@ -365,6 +365,18 @@ This is a fictional educational portfolio project created for AI governance, ris
 
 ---
 
+## License
+
+This portfolio is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+You may share this work with attribution, but you may not use it commercially or distribute modified versions.
+
+Screenshots, platform names, trademarks, and references to third-party services, including VerifyWise, remain the property of their respective owners.
+
+See [LICENSE](./LICENSE) for details.
+
+---
+
 ## About
 
 **Joyce Johnson**  
