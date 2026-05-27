@@ -1,11 +1,11 @@
 # AI Governance Portfolio
 ## Automated Loan Underwriting System — Meridian Financial Services
 
-**Practitioner:** Joyce Johnson
-**GitHub:** github.com/joieux
-**Platform:** VerifyWise
-**Training Platform:** Cyberpros Training
-**Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001
+**Practitioner:** Joyce Johnson<br>
+**GitHub:** github.com/joieux<br>
+**Platform:** VerifyWise<br>
+**Training Platform:** Cyberpros Training<br>
+**Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001<br>
 **Status:** Completed — May 2026
 
 ---
