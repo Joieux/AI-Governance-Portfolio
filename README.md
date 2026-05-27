@@ -303,7 +303,7 @@ Completed EU AI Act requirements, assessments, CE Marking conformity steps, and 
 
 ---
 
-### Final Step — Portfolio Report
+### Portfolio Report
 
 Generated the VerifyWise use case report for the Meridian Automated Loan Underwriting System and exported as a PDF.
 
@@ -331,6 +331,16 @@ Based on the full assessment, **Meridian is not ready for unrestricted productio
 
 Conditional production approval may be appropriate once these controls are in place and reviewed by the governance committee.
 
+## Portfolio Conclusion
+
+This project demonstrates my ability to evaluate a high-risk AI system from an AI governance, risk, and compliance perspective.
+
+The Meridian Automated Loan Underwriting System offers business benefits, including faster decisions, improved consistency, and operational efficiency. However, because it affects access to credit and automates most decisions, it requires strong governance before deployment.
+
+As AI Governance Lead, my assessment found that the system should not receive unrestricted production approval until Meridian completes required fairness, explainability, human oversight, vendor, monitoring, privacy, and governance controls.
+
+This project reflects how I would support responsible AI deployment in a real organization.
+
 ---
 
 ## Frameworks Applied
@@ -346,6 +356,12 @@ Conditional production approval may be appropriate once these controls are in pl
 ## Skills Demonstrated
 
 `AI Risk Assessment` · `Model Risk Management` · `Fair Lending Compliance` · `Third-Party AI Vendor Risk` · `Governance Framework Design` · `EU AI Act` · `NIST AI RMF` · `ISO/IEC 42001` · `VerifyWise` · `Responsible AI` · `AI Policy` · `Bias and Fairness Controls` · `Explainability Assessment` · `Deployment Readiness Review` · `Incident Management` · `Fundamental Rights Impact Assessment (FRIA)` · `CE Marking` · `AI Lifecycle Governance`
+
+---
+
+## Disclaimer
+
+This is a fictional educational portfolio project created for AI governance, risk, and compliance training. It does not represent legal advice, regulatory certification, credit decisioning advice, or an actual assessment of a real financial institution.
 
 ---
 
