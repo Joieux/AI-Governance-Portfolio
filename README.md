@@ -2,9 +2,9 @@
 ## Automated Loan Underwriting System — Meridian Financial Services
 
 **Practitioner:** Joyce Johnson
-**GitHub:** [github.com/Joieux](https://github.com/Joieux)
-**Platform:** [VerifyWise](https://cyberpros.verifywise.ai/)
-**Training Platform:** [Cyberpros Training](https://cyberprostraining.com)
+**GitHub:** github.com/joieux
+**Platform:** VerifyWise
+**Training Platform:** Cyberpros Training
 **Frameworks Applied:** EU AI Act · NIST AI RMF · ISO/IEC 42001
 **Status:** Completed — May 2026
 
