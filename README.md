@@ -13,7 +13,9 @@
 
 I served as the **AI Governance Lead** for a fictional high-risk AI governance assessment involving Meridian Financial Services, a mid-sized financial services company piloting an automated loan underwriting system.
 
-The system uses a third-party AI model, **CrediSure Credit Decision Engine v2.3**, to evaluate small business loan applications and produce one of three outcomes:
+The system uses a third-party AI model, **CrediSure Credit Decision Engine v2.3**, to evaluate small business loan applications and produce one of three outcomes: auto-approve, auto-deny, or route to manual review.
+
+**Decision: Conditional hold.** Production deployment is blocked until the required conditions in the [assessment summary](#governance-assessment-summary) are met.
 
 ---
 
@@ -264,9 +266,11 @@ Completed five ISO/IEC 42001 clauses and three annex controls covering scope def
 | Clause 6.1.2 | AI risk assessment | Implemented |
 | Clause 6.1.3 | AI risk treatment | Implemented |
 | Clause 9.3 | Management review | Implemented |
-| Annex A.5.2 | AI governance framework | Implemented |
-| Annex A.8 | AI system lifecycle management | Implemented |
-| Annex A.11 | Management of third-party AI related risks | Implemented |
+| Annex A.2 | Policies related to AI | Implemented |
+| Annex A.6 | AI system life cycle | Implemented |
+| Annex A.10 | Third-party and customer relationships | Implemented |
+
+Annex A references follow the published ISO/IEC 42001:2023 numbering. VerifyWise displays its own numbers for the same areas (A.5.2, A.8, and A.11), which appear in the platform.
 
 📁 [ISO 42001 details →](./11-iso-42001/README.md)
 
@@ -297,7 +301,7 @@ Completed EU AI Act requirements, assessments, CE Marking conformity steps, and 
 
 **CE Marking:** High-risk classification confirmed (Annex III 5). Technical documentation compiled. Internal review and sign-off pending. Three policies linked.
 
-**FRIA Deployment Decision:** Proceed with conditions — fairness testing, proxy-bias review, reason code validation, human oversight procedures, appeal handling, vendor obligations, security/privacy review, and monitoring thresholds must be completed before full production approval.
+**FRIA Deployment Decision:** Conditional hold — fairness testing, proxy-bias review, reason code validation, human oversight procedures, appeal handling, vendor obligations, security/privacy review, and monitoring thresholds must be completed before the hold can be lifted.
 
 📁 [EU AI Act details →](./13-eu-ai-act/README.md)
 
@@ -319,7 +323,7 @@ Generated the VerifyWise use case report for the Meridian Automated Loan Underwr
 
 ## Governance Assessment Summary
 
-Based on the full assessment, **Meridian is not ready for unrestricted production deployment** as of the assessment date. The following conditions must be met before launch:
+**Decision: Conditional hold.** Based on the full assessment, Meridian is not ready for production deployment as of the assessment date. Deployment is blocked until all of the following conditions are met:
 
 - Pre-production fairness testing and disparate impact analysis completed
 - Denial reason codes validated against actual model outputs
@@ -329,7 +333,7 @@ Based on the full assessment, **Meridian is not ready for unrestricted productio
 - Monitoring thresholds and escalation rules configured
 - Governance training completed for all 12 stakeholders
 
-Conditional production approval may be appropriate once these controls are in place and reviewed by the governance committee.
+Once these conditions are met, the governance committee can review the evidence and decide whether to lift the hold for a limited, controlled pilot.
 
 ## Portfolio Conclusion
 
@@ -337,7 +341,7 @@ This project demonstrates my ability to evaluate a high-risk AI system from an A
 
 The Meridian Automated Loan Underwriting System offers business benefits, including faster decisions, improved consistency, and operational efficiency. However, because it affects access to credit and automates most decisions, it requires strong governance before deployment.
 
-As AI Governance Lead, my assessment found that the system should not receive unrestricted production approval until Meridian completes required fairness, explainability, human oversight, vendor, monitoring, privacy, and governance controls.
+As AI Governance Lead, I recommended a conditional hold: the system should not go into production until Meridian completes the required fairness, explainability, human oversight, vendor, monitoring, privacy, and governance controls.
 
 This project reflects how I would support responsible AI deployment in a real organization.
 

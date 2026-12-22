@@ -37,13 +37,13 @@ Meridian has documented the intended purpose, use context, stakeholders, assumpt
 
 ### MEASURE 2.2.1 — Test Evidence and Evaluation Planning
 
-Meridian has identified the test evidence, metrics, and evaluation areas needed to assess the loan underwriting system before production deployment. Required evaluation areas include fairness testing, disparate impact analysis, proxy-bias review, reason code validation, data quality checks, model confidence review, automated denial sampling, human override tracking, appeal outcome monitoring, drift monitoring, and security/privacy review. Testing is not fully complete, so the system is not ready for full production approval. Required evaluation evidence is documented as a condition in the risk register, vendor/model review, human oversight procedure, and production readiness decision memo.
+Meridian has identified the test evidence, metrics, and evaluation areas needed to assess the loan underwriting system before production deployment. Required evaluation areas include fairness testing, disparate impact analysis, proxy-bias review, reason code validation, data quality checks, model confidence review, automated denial sampling, human override tracking, appeal outcome monitoring, drift monitoring, and security/privacy review. Testing is not fully complete, so the system is not ready for production approval. Required evaluation evidence is documented as a condition in the risk register, vendor/model review, human oversight procedure, and production readiness decision memo.
 
 ---
 
 ### MANAGE 1.1.2 — Prioritized AI Risk Treatment
 
-Meridian has prioritized treatment of documented AI risks based on likelihood, severity, applicant impact, regulatory exposure, and available mitigation methods. The highest-priority risks are discriminatory lending outcomes, proxy bias through credit and business variables, and lack of meaningful human oversight. Required treatments include fairness testing, proxy-bias review, reason code validation, human review triggers, appeal and reconsideration procedures, vendor due diligence, audit logging, monitoring thresholds, incident escalation, and governance committee approval. The final recommendation is conditional approval only after required treatments and evidence are completed.
+Meridian has prioritized treatment of documented AI risks based on likelihood, severity, applicant impact, regulatory exposure, and available mitigation methods. The highest-priority risks are discriminatory lending outcomes, proxy bias through credit and business variables, and lack of meaningful human oversight. Required treatments include fairness testing, proxy-bias review, reason code validation, human review triggers, appeal and reconsideration procedures, vendor due diligence, audit logging, monitoring thresholds, incident escalation, and governance committee approval. The final recommendation is a conditional hold until required treatments and evidence are completed.
 
 ---
 

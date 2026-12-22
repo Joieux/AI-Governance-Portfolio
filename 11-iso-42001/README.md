@@ -4,7 +4,7 @@
 
 ## Overview
 
-Four ISO/IEC 42001 clauses and three annexes were assessed for the Meridian Automated Loan Underwriting System. These controls establish the AI management system requirements for scope, roles, risk assessment, risk treatment, and management review.
+Five ISO/IEC 42001 clauses and three Annex A control areas were assessed for the Meridian Automated Loan Underwriting System. These controls establish the AI management system requirements for scope, roles, risk assessment, risk treatment, and management review.
 
 ---
 
@@ -62,15 +62,17 @@ Management review is represented by the production readiness decision process. L
 
 | Annex | Title | Status | Owner |
 |---|---|---|---|
-| A.5.2 | AI governance framework | Implemented | AI Governance Lead |
-| A.8 | AI system lifecycle management | Implemented | AI Governance Lead |
-| A.11 | Management of third-party AI related risks | Implemented | Vendor Risk Owner |
+| A.2 | Policies related to AI | Implemented | AI Governance Lead |
+| A.6 | AI system life cycle | Implemented | AI Governance Lead |
+| A.10 | Third-party and customer relationships | Implemented | Vendor Risk Owner |
+
+Annex A references follow the published ISO/IEC 42001:2023 numbering. VerifyWise displays its own numbers for the same areas (A.5.2, A.8, and A.11), which appear in the platform.
 
 ---
 
 ## Annex Summaries
 
-### A.5.2 — AI Governance Framework
+### A.2 — Policies Related to AI
 
 Meridian has established an AI governance framework for the loan underwriting system that includes an approval workflow, defined governance roles, three core AI policies, risk register, evidence pack, human oversight procedure, vendor review, framework assessments, and production readiness decision memo. The framework supports review of high-risk AI systems before production deployment and requires executive approval before the system can be used in production.
 
@@ -78,15 +80,15 @@ Meridian has established an AI governance framework for the loan underwriting sy
 
 ---
 
-### A.8 — AI System Lifecycle Management
+### A.6 — AI System Life Cycle
 
-Meridian manages the AI system lifecycle through documented intake, use case registration, model inventory, dataset registration, vendor review, risk assessment, evidence collection, human oversight planning, framework assessment, and production readiness review. The system is currently in pre-production pilot status. Production deployment is conditional on completing fairness testing, proxy-bias review, reason code validation, security/privacy review, monitoring thresholds, vendor obligations, and governance committee sign-off.
+Meridian manages the AI system lifecycle through documented intake, use case registration, model inventory, dataset registration, vendor review, risk assessment, evidence collection, human oversight planning, framework assessment, and production readiness review. The system is currently in pre-production pilot status. Production deployment is on conditional hold pending fairness testing, proxy-bias review, reason code validation, security/privacy review, monitoring thresholds, vendor obligations, and governance committee sign-off.
 
 **Evidence attached:** AI System Profile and Governance Intake Record
 
 ---
 
-### A.11 — Management of Third-Party AI Related Risks
+### A.10 — Third-Party and Customer Relationships
 
 Meridian has identified CrediSure AI as the third-party vendor providing the CrediSure Credit Decision Engine. Third-party AI risks include limited model transparency, dependency on vendor reason codes, incomplete validation evidence, model update risk, accountability gaps, security/privacy risk, and vendor monitoring obligations. Meridian requires vendor documentation, validation evidence, fairness testing support, reason code methodology, security documentation, audit support, incident notification, and model change notification before production deployment.
 
@@ -96,4 +98,4 @@ Meridian has identified CrediSure AI as the third-party vendor providing the Cre
 
 ![ISO 42001 Clauses and Annexes](../screenshots/11-iso-42001.png)
 
-> *This screenshot shows the three must-have ISO 42001 Annex controls completed for the Meridian Automated Loan Underwriting System: AI governance framework, AI system lifecycle management, and third-party AI risk management.*
+> *This screenshot shows the three must-have ISO 42001 Annex control areas completed for the Meridian Automated Loan Underwriting System: policies related to AI, AI system life cycle, and third-party relationships. The numbers on screen are VerifyWise's own.*

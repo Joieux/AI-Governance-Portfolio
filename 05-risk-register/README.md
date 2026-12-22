@@ -168,7 +168,7 @@ Human review must be triggered by:
 - Insufficient explanations
 
 **Recommendations:**  
-Conditional approval only if human oversight rules are documented, tested, and monitored.
+Keep the conditional hold until human oversight rules are documented, tested, and monitored.
 
 ---
 

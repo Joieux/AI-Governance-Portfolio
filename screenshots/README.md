@@ -17,6 +17,6 @@ This folder contains VerifyWise platform screenshots documenting the completed g
 | `08-vendor-management.png` | Step 8 — Vendor | CrediSure AI vendor record |
 | `09-policy-manager.png` | Step 9 — Policies | All three organizational policies in the policy library |
 | `10-incident-management.png` | Step 10 — Incident | Pre-production incident record for disparate approval-rate pattern |
-| `11-iso-42001.png` | Step 11 — ISO 42001 | ISO 42001 Annex controls completed (A.5.2, A.8, A.11) |
+| `11-iso-42001.png` | Step 11 — ISO 42001 | ISO 42001 Annex control areas completed (A.2, A.6, A.10) |
 | `12-nist-ai-rmf.png` | Step 12 — NIST AI RMF | Four NIST AI RMF controls completed (GOVERN, MAP, MEASURE, MANAGE) |
-| `13-eu-ai-act-fria.png` | Step 13 — EU AI Act FRIA | EU AI Act FRIA summary with conditional approval recommendation |
+| `13-eu-ai-act-fria.png` | Step 13 — EU AI Act FRIA | EU AI Act FRIA summary with risk score and flagged rights |
