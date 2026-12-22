@@ -10,7 +10,7 @@
 | **Website** | https://cyberprostraining.com |
 | **Vendor Contact** |Enterprise AI Risk Liaison |
 | **Review Status** | In Review |
-| **Review Date** | May 23, 2025 |
+| **Review Date** | May 23, 2026 |
 
 ## What the Vendor Provides
 

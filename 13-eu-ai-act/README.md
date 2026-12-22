@@ -45,7 +45,7 @@ Applicants who receive automated denials must receive understandable reason code
 
 ### Project Scope
 
-The system uses the CrediSure Credit Decision Engine to evaluate small business loan applications and produce auto-approve, auto-deny, or manual review outcomes. Approximately 94% of applications may be processed automatically, with approximately 6% routed to human review. The system is currently in pre-production governance review and is not approved for full production deployment.
+The system uses the CrediSure Credit Decision Engine to evaluate small business loan applications and produce auto-approve, auto-deny, or manual review outcomes. Approximately 94% of applications may be processed automatically, with approximately 6% routed to human review. The system is currently in pre-production governance review and is not approved for production deployment.
 
 ### Risk Management System
 
@@ -85,7 +85,7 @@ The system is classified as high-risk under Annex III 5 — Access to essential 
 | Stakeholder Consultation & Sign-Off | Planned |
 | Summary & Recommendation | Complete |
 
-**Deployment Decision:** Proceed with conditions
+**Deployment Decision:** Conditional hold (revised December 22, 2026; the May 2026 version read "Proceed with conditions")
 
 **Flagged Rights:**
 - Right to privacy — Severity: High
@@ -101,7 +101,7 @@ The system is classified as high-risk under Annex III 5 — Access to essential 
 
 **Decision Rationale:**
 
-The FRIA identifies material fundamental rights risks because the system may affect access to credit through automated underwriting decisions. Key concerns include privacy, personal data protection, discriminatory outcomes, proxy bias, weak explainability, inaccurate automated denials, limited human review, and the need for an effective appeal process. Meridian should conditionally approve only a limited, controlled deployment after fairness testing, proxy-bias review, reason code validation, human oversight procedures, appeal handling, vendor obligations, security/privacy review, monitoring thresholds, and governance committee approval are completed.
+The FRIA identifies material fundamental rights risks because the system may affect access to credit through automated underwriting decisions. Key concerns include privacy, personal data protection, discriminatory outcomes, proxy bias, weak explainability, inaccurate automated denials, limited human review, and the need for an effective appeal process. Meridian should hold production deployment until fairness testing, proxy-bias review, reason code validation, human oversight procedures, appeal handling, vendor obligations, security/privacy review, monitoring thresholds, and governance committee approval are completed. A limited, controlled pilot can be considered only after that.
 
 ---
 
@@ -109,4 +109,4 @@ The FRIA identifies material fundamental rights risks because the system may aff
 
 ![EU AI Act FRIA Summary](../screenshots/13-eu-ai-act-fria.png)
 
-> *This screenshot shows the EU AI Act FRIA summary for the Meridian Automated Loan Underwriting System, including stakeholder consultation status, flagged rights, risk score, and conditional approval recommendation.*
+> *This screenshot shows the EU AI Act FRIA summary for the Meridian Automated Loan Underwriting System, including completion, risk score, flagged rights, and submission status.*

@@ -59,7 +59,7 @@ Incident requires review before production approval. Approval should remain pend
 
 ## Governance Note
 
-This incident reinforces why the current recommendation is **conditional approval only**. The disparate approval-rate pattern found during pre-production validation is directly connected to the six governance risks identified in the risk register — particularly Risk 1 (discriminatory lending outcomes) and Risk 2 (proxy bias through credit and business variables).
+This incident reinforces why the current recommendation is a **conditional hold**. The disparate approval-rate pattern found during pre-production validation is directly connected to the six governance risks identified in the risk register — particularly Risk 1 (discriminatory lending outcomes) and Risk 2 (proxy bias through credit and business variables).
 
 ## Screenshot
 

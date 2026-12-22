@@ -17,7 +17,7 @@ Five governance evidence documents were uploaded to document the substantive gov
 
 ## Files
 
-The evidence documents are stored in this folder. 
+The evidence documents are stored in this folder. Four of them (1, 2, 3, and 5) were revised to version 1.1 on December 22, 2026 to state the recommendation as a conditional hold. The screenshot below shows the version 1.0 files uploaded in May 2026.
 
 ## Screenshot
 
