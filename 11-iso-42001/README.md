@@ -98,4 +98,4 @@ Meridian has identified CrediSure AI as the third-party vendor providing the Cre
 
 ![ISO 42001 Clauses and Annexes](../screenshots/11-iso-42001.png)
 
-> *This screenshot shows the three must-have ISO 42001 Annex control areas completed for the Meridian Automated Loan Underwriting System: policies related to AI, AI system life cycle, and third-party relationships. The numbers on screen are VerifyWise's own.*
+> *This screenshot shows the three must-have ISO 42001 Annex control areas completed for the Meridian Automated Loan Underwriting System: policies related to AI, AI system life cycle, and third-party relationships. The numbers on screen are VerifyWise's own. The screenshot was taken in May 2026; the status tables above are current.*

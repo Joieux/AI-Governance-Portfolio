@@ -371,9 +371,13 @@ This is a fictional educational portfolio project created for AI governance, ris
 
 ## License
 
+© 2026 Joyce Johnson. Created in Cyber Pros' "Becoming an AI GRC Practitioner" training program. Program materials © Cyber Pros, used with permission.
+
 This portfolio is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
 
 You may share this work with attribution, but you may not use it commercially or distribute modified versions.
+
+The license covers Joyce Johnson's work only. Cyber Pros program materials, including the document template, remain the property of Cyber Pros.
 
 Screenshots, platform names, trademarks, and references to third-party services, including VerifyWise, remain the property of their respective owners.
 
